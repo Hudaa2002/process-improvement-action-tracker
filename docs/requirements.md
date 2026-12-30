@@ -15,10 +15,10 @@
 13. Personal Work Dashboard
 
 # Non Functional requirements
-
 1. Security
 2. Performance
 3. Usability
 4. Reliability
 5. Maintainability
 6. Compatibility
+
