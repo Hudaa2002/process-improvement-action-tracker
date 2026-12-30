@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process Improvement Action Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Process Improvement Action Tracker</h1>
+            <p>Manage and monitor departmental activities</p>
+        </header>
+
+        <section class="form-card">
+            <h2 id="formTitle">Add New Activity</h2>
+
+            <form id="activityForm">
+                <input type="hidden" id="editId">
+
+                <label for="title">Activity Title</label>
+                <input type="text" id="title" placeholder="Enter activity title" required>
+
+                <label for="section">Department / Section</label>
+                <select id="section" required>
+                    <option value="">Select section</option>
+                    <option value="Training">Training</option>
+                    <option value="Monitoring">Monitoring</option>
+                    <option value="Technical">Technical</option>
+                </select>
+
+                <label for="pic">Person in Charge</label>
+                <input type="text" id="pic" placeholder="Enter person in charge" required>
+
+                <label for="targetDate">Target Date</label>
+                <input type="date" id="targetDate" required>
+
+                <label for="status">Status</label>
+                <select id="status" required>
+                    <option value="">Select status</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Ongoing">Ongoing</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <div class="form-buttons">
+                    <button type="submit" id="submitButton">Add Activity</button>
+                    <button type="button" id="cancelButton" class="cancel" hidden>
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <section class="table-card">
+            <h2>Activity List</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No.</th>
+                            <th>Activity Title</th>
+                            <th>Section</th>
+                            <th>Person in Charge</th>
+                            <th>Target Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="activityTable">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage">No activities recorded yet.</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

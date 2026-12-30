@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FAF9FC;
+    color: #343444;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #7667A8;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+}
+
+.form-card,
+.table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #5D5482;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DDD9E8;
+    border-radius: 8px;
+    background: #FEFDFF;
+    font-size: 14px;
+    margin-top: -5px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #DCD6F7;
+    border-color: #A99BD8;
+}
+
+.form-buttons {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+button {
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #DCD6F7;
+    color: #40375F;
+    font-weight: 600;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.cancel {
+    background: #EAE8EF;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th,
+td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #EEEAF3;
+    font-size: 14px;
+}
+
+th {
+    background: #F0EDFA;
+    color: #5D5482;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.Pending {
+    background: #FFF0C2;
+}
+
+.Ongoing {
+    background: #D9EAF7;
+}
+
+.Completed {
+    background: #D7F0E3;
+}
+
+.Overdue {
+    background: #F8D7DA;
+}
+
+.edit-btn {
+    background: #D9EAF7;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: #F8D7DA;
+}
+
+#emptyMessage {
+    color: #888;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-buttons {
+        grid-column: 1;
+    }
+
+    .form-card,
+    .table-card {
+        padding: 18px;
+    }
+}
